@@ -122,7 +122,7 @@ export function PreferencesModal() {
         </div>
         <div className="mt-5 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
           <button
-            className={`${outline} order-last col-span-2 sm:order-none sm:mr-auto`}
+            className={`${outline} order-last col-span-2 sm:order-0 sm:mr-auto`}
             onClick={closeSettings}
           >
             Cancel
